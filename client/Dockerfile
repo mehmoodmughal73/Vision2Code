@@ -4,7 +4,7 @@ FROM node:18-alpine AS builder
 WORKDIR /app
 
 # Copy files and install deps
-COPY package.json package-lock.json ./
+COPY package.json ./
 RUN npm install
 
 # Copy the source code
